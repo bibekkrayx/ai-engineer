@@ -1,3 +1,7 @@
+def greet():
+    print("Hello!")
+
+
 def main():
     print("Hello from ai-engineer!")
 
