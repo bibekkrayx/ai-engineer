@@ -1,3 +1,4 @@
+# Historical standalone requirements. Use pyproject.toml and the root uv.lock for the workspace.
 fastapi[standard]
 uvicorn[standard]
 sqlmodel

@@ -1,2 +1,3 @@
+# Historical standalone requirements. Use pyproject.toml and the root uv.lock for the workspace.
 uvicorn
 fastapi[standard]
