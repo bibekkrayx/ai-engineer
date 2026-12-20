@@ -1,8 +1,0 @@
-spring:
-  application:
-    name: llmcall
-  ai:
-    openai:
-      api-key: ${OPENAI_API_KEY}
-      chat:
-        model: ${OPENAI_MODEL}

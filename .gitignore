@@ -6,7 +6,7 @@ __pycache__/
 *$py.class
 *.so
 
-# Virtual environments
+# UV uses the root .venv. Ignore local virtual environments at any depth.
 .venv/
 venv/
 env/
